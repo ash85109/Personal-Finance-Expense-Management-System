@@ -1,0 +1,187 @@
+body{
+    margin:0;
+    padding:0;
+    font-family:'Poppins', sans-serif;
+    background:#0f172a;
+    color:white;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+}
+
+.container{
+    text-align:center;
+    background:#1e293b;
+    padding:50px;
+    border-radius:20px;
+    width:500px;
+    box-shadow:0 0 20px rgba(0,0,0,0.3);
+}
+
+h1{
+    font-size:38px;
+    margin-bottom:20px;
+}
+
+p{
+    font-size:18px;
+    margin-bottom:35px;
+    color:#cbd5e1;
+}
+
+button{
+    padding:12px 28px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    background:#3b82f6;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#2563eb;
+    transform:translateY(-3px);
+}
+input{
+    width:90%;
+    padding:14px;
+    margin:12px 0;
+    border:none;
+    border-radius:10px;
+    outline:none;
+    font-size:16px;
+}
+
+form{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+}
+.dashboard{
+    width:90%;
+    margin:auto;
+    padding-top:50px;
+}
+
+.dashboard h1{
+    text-align:center;
+    margin-bottom:40px;
+}
+
+.cards{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+}
+
+.card{
+    background:#1e293b;
+    padding:30px;
+    width:250px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 0 15px rgba(0,0,0,0.3);
+    transition:0.3s;
+    margin-top: 400px;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+.card h2{
+    margin-bottom:15px;
+    color:#cbd5e1;
+}
+
+.card p{
+    font-size:28px;
+    font-weight:bold;
+    color:#3b82f6;
+}
+
+table{
+    width:90%;
+    margin:40px auto;
+    border-collapse:collapse;
+    background:#1e293b;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+th, td{
+    padding:15px;
+    text-align:center;
+}
+
+th{
+    background:#3b82f6;
+}
+
+tr:nth-child(even){
+    background:#334155;
+}
+.chart-container{
+    width:400px;
+    margin:50px auto;
+    background:white;
+    padding:20px;
+    border-radius:20px;
+}
+select{
+    width:95%;
+    padding:14px;
+    margin:12px 0;
+    border:none;
+    border-radius:10px;
+    font-size:16px;
+}
+.sidebar{
+    position: fixed;
+    left: 0;
+    top: 0;
+    width: 200px;
+    height: 100%;
+    background: #1e293b;
+    padding: 20px;
+}
+
+.sidebar h2{
+    color: white;
+    margin-bottom: 30px;
+}
+
+.sidebar a{
+    display: block;
+    color: white;
+    text-decoration: none;
+    margin: 15px 0;
+    padding: 10px;
+    border-radius: 8px;
+}
+
+.sidebar a:hover{
+    background: #3b82f6;
+}
+
+.main{
+    margin-left: 220px;
+    padding: 20px;
+}
+#mainimg{
+    background-image: url('https://images.unsplash.com/photo-1666875753105-c63a6f3bdc86?q=80&w=873&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    }
+    #finance{
+        color: darkkhaki;
+        text-decoration: underline;
+    }
+    .border{
+        border:2px solid cornflowerblue;
+    }

@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Dashboard</title>
+
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+    <div class="sidebar">
+        <h2 id="finance" >Finance App</h2>
+
+        <a href="/dashboard" class="border">Dashboard</a>
+        <a href="/add-expense" class="border">Add Expense</a>
+        <a href="/logout" class="border">Logout</a>
+    </div>
+
+    <div class="main">
+<div class="dashboard">
+
+  <h1>Expense Dashboard</h1>
+
+  <div style="text-align:center; margin-bottom:30px;">
+
+  <a href="/add-expense">
+    <button>Add Expense</button>
+  </a>
+
+  <a href="/logout">
+    <button>Logout</button>
+  </a>
+
+</div>
+
+  <div class="cards">
+
+    <div class="card">
+      <h2>Total Balance</h2>
+      <p>₹<%= totalBalance %></p>
+    </div>
+
+    <div class="card">
+      <h2>Total Income</h2>
+      <p>₹50,000</p>
+    </div>
+
+    <div class="card">
+      <h2>Total Expenses</h2>
+      <p>₹<%= totalExpense %></p>
+    </div>
+
+  </div>
+
+  <div class="chart-container">
+       <canvas id="expenseChart"></canvas>
+   </div>
+
+  <h1 style="margin-top:50px;">Expense History</h1>
+
+  <table>
+
+      <tr>
+          <th>Title</th>
+          <th>Amount</th>
+          <th>Category</th>
+          <th>Date</th>
+          <th>Action</th>
+      </tr>
+
+  <% expenses.forEach(expense => { %>
+
+    <tr>
+      <td><%= expense.title %></td>
+      <td>₹ <%= expense.amount %></td>
+      <td><%= expense.category %></td>
+      <td><%= expense.date %></td>
+      <td><a href="/delete/<%= expense._id %>"><button>Delete</button></a></td>
+    </tr>
+
+  <% }) %>
+
+</table>
+
+</div>
+<script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+<script>
+
+
+
+const ctx = document.getElementById('expenseChart');
+
+new Chart(ctx, {
+    type: 'pie',
+    data: {
+        labels: ['Food', 'Travel', 'Shopping', 'Bills'],
+        datasets: [{
+            label: 'Expenses',
+            data: [
+                <%= food %>,
+                <%= travel %>,
+                <%= shopping %>,
+                <%= bills %>
+            ],
+            borderWidth: 1
+        }]
+    }
+});
+</script>
+</div>
+</body>
+</html>
